@@ -1,0 +1,24 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+/data/
+
+# Local research, workspace settings, and credentials
+/AGENTS.md
+/research/inbox/
+/research/sources/
+/deep-research-report*.md
+.codex/
+.claude/
+.agents/
+.cursor/
+CLAUDE.md
+CHATGPT.md
+GEMINI.md
+.mcp.json
+.kaggle/
+kaggle.json
+access_token
